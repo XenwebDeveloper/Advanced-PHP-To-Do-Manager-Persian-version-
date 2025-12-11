@@ -1,0 +1,60 @@
+@media (max-width: 900px) {
+    .taskSubject {
+        display: flex;
+        align-content: center;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 20px;
+        font-weight: 100;
+        padding: 1dvh 0;
+    }
+
+    .taskSubject h2 {
+        color: var(--text);
+        font-size: 17px;
+        font-weight: 100;
+    }
+
+    .taskSubject b {
+        display: none;
+    }
+
+    .task {
+        background: var(--dark-gray);
+        padding: 15px;
+        margin-bottom: 10px;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        font-size: 15px !important;
+        font-weight: 100 !important;
+    }
+
+    .task-text {
+        display: flex;
+        flex-direction: row;
+        align-content: center;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .task-title {
+        width: auto;
+        color: var(--text);
+        padding: 0 0 0 20px;
+        border-left: 0px solid var(--gray);
+        display: -webkit-box;
+        -webkit-line-clamp: 1;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        min-inline-size: fit-content;
+    }
+
+    .task p {
+        display: none;
+    }
+}

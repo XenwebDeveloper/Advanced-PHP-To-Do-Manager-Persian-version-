@@ -1,0 +1,24 @@
+:root {
+    --body-bg: #000000;
+    --body-bg2: #151515;
+    --bg-secondary: #202020;
+    --bg-secondary-hover: #1c1c1e;
+    --transparent: #00000000;
+    --border: #5454547d;
+    --border-hover: #54525b;
+    --shadow:#00000053;
+    --white:#ffffff;
+    --gray:#3f3f3f;
+    --dark-gray:#2e2e2ea9;
+    --black:#000000
+    --dark-purple:#523997;
+    --red:#ff0033;
+    --hover:#2600ff;
+    --glow-hover:#0018b5;
+    --btn1:#2600ff;
+    --btn1-t:#fff;
+    --btn2:#28139c;
+    --btn2-t:#fff;
+    --text:#ffffff;
+    --subtext:#c7c7c7;
+}

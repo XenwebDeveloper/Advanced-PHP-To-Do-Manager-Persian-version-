@@ -1,0 +1,23 @@
+@font-face {
+    font-family: kalameh-bold;
+    src: url(../../fonts/kalameh/Kalameh-Bold.eot);
+    src: url(../../fonts/kalameh/Kalameh-Bold.ttf);
+    src: url(../../fonts/kalameh/Kalameh-Bold.woff);
+    src: url(../../fonts/kalameh/Kalameh-Bold.woff2);
+}
+
+@font-face {
+    font-family: kalameh-semibold;
+    src: url(../../fonts/kalameh/Kalameh-semibold.eot);
+    src: url(../../fonts/kalameh/Kalameh-semibold.ttf);
+    src: url(../../fonts/kalameh/Kalameh-semibold.woff);
+    src: url(../../fonts/kalameh/Kalameh-semibold.woff2);
+}
+
+@font-face {
+    font-family: kalameh-medium;
+    src: url(../../fonts/kalameh/Kalameh-medium.eot);
+    src: url(../../fonts/kalameh/Kalameh-medium.ttf);
+    src: url(../../fonts/kalameh/Kalameh-medium.woff);
+    src: url(../../fonts/kalameh/Kalameh-medium.woff2);
+}

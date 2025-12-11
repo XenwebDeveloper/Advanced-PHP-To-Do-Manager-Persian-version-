@@ -1,0 +1,127 @@
+.taskSubject {
+    display: flex;
+    align-content: center;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    font-weight: 100;
+    padding: 1dvh 0;
+}
+
+.taskSubject h2 {
+    color: var(--text);
+}
+
+.taskSubject b {
+    color: var(--subtext);
+}
+
+.task {
+    background: var(--dark-gray);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    font-size: 15px !important;
+    font-weight: 100 !important;
+}
+
+.task-text {
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+}
+
+.task-title {
+    width: auto;
+    color: var(--text);
+    padding: 0 0 0 20px;
+    border-left: 2px solid var(--gray);
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-inline-size: fit-content;
+}
+
+.task p {
+    width: auto;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    color: var(--subtext);
+}
+
+input,
+textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    border-radius: 10px;
+    resize: none;
+    color: var(--text);
+    background: var(--dark-gray);
+    font-family: kalameh-medium;
+    stroke: none;
+    border: none;
+    outline: none;
+}
+
+#saveBtn {
+    width: 100%;
+    margin: 0 0 2dvh 0;
+    background: var(--gray);
+    border: 1px solid var(--border);
+    transition: 0.5s !important;
+}
+
+#saveBtn:hover {
+    color: var(--text);
+    background: var(--btn1);
+    border: 1px solid var(--btn1);
+    filter: drop-shadow(0 0 50px var(--hover));
+}
+
+button {
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 100;
+    font-family: kalameh-medium;
+    padding: 0px 17px;
+    border-radius: 5px;
+    border: 0;
+    cursor: pointer;
+    background: var(--gray);
+    color: var(--subtext);
+    transition: 0.5s;
+}
+
+button:hover {
+    background: var(--red);
+    color: var(--black);
+}
+
+#logoutBTN {
+    padding: 0px 17px;
+    border-radius: 20px;
+    border: 2px solid var(--red);
+    cursor: pointer;
+    background: var(--transparent);
+    color: var(--red);
+    transition: 0.5s;
+}
+
+#logoutBTN:hover {
+    border: 2px solid var(--red);
+    cursor: pointer;
+    background: var(--red);
+    color: var(--black);
+}

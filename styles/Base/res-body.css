@@ -1,0 +1,32 @@
+@media (max-width: 900px) {
+    .container {
+        gap: 10px;
+    }
+
+    .main {
+        padding: 5px 15px;
+    }
+
+    .main-header {
+        padding: 10px 0;
+    }
+
+    .sidebar {
+        grid-column: 1;
+        grid-row: 1 / span 1;
+        height: calc(100% - 0px);
+        display: flex;
+        align-content: center;
+        justify-content: center;
+        align-items: stretch;
+        justify-items: stretch;
+        padding: 15px 0px;
+        gap: 10px;
+        flex-direction: column;
+    }
+
+    .sidebar-qr,
+    .sidebar-link {
+        display: none !important;
+    }
+}
